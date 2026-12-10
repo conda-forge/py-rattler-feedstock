@@ -289,6 +289,5 @@ In order to produce a uniquely identifiable distribution:
 Feedstock Maintainers
 =====================
 
-* [@baszalmstra](https://github.com/baszalmstra/)
-* [@pavelzw](https://github.com/pavelzw/)
+* [@conda-forge/rattler](https://github.com/orgs/conda-forge/teams/rattler/)
 
